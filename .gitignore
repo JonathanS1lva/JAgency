@@ -1,0 +1,10 @@
+# Node or package folders (if any)
+node_modules/
+npm-debug.log
+
+# Environment files
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
